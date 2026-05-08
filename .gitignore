@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Package/build files
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Generated plots / outputs
+outputs/
+results/
+figures/
+plots/
+
+# Data files, if generated locally
+data/
+datasets/
+*.csv
+*.xlsx
+*.pkl
+*.joblib
+
+# Jupyter
+*.ipynb
+
+# Environment variables
+.env
+.env.*
